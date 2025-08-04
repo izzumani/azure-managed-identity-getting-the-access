@@ -1,0 +1,5 @@
+C:\tmp12\bin\Publish\blobapp-token.exe
+C:\tmp12\bin\Publish\blobapp-token.dll
+C:\tmp12\bin\Publish\blobapp-token.deps.json
+C:\tmp12\bin\Publish\blobapp-token.runtimeconfig.json
+C:\tmp12\bin\Publish\blobapp-token.pdb

@@ -1,0 +1,14 @@
+C:\tmp12\blobapp-token\bin\Release\net8.0\blobapp-token.exe
+C:\tmp12\blobapp-token\bin\Release\net8.0\blobapp-token.deps.json
+C:\tmp12\blobapp-token\bin\Release\net8.0\blobapp-token.runtimeconfig.json
+C:\tmp12\blobapp-token\bin\Release\net8.0\blobapp-token.dll
+C:\tmp12\blobapp-token\bin\Release\net8.0\blobapp-token.pdb
+C:\tmp12\blobapp-token\obj\Release\net8.0\blobapp-token.GeneratedMSBuildEditorConfig.editorconfig
+C:\tmp12\blobapp-token\obj\Release\net8.0\blobapp-token.AssemblyInfoInputs.cache
+C:\tmp12\blobapp-token\obj\Release\net8.0\blobapp-token.AssemblyInfo.cs
+C:\tmp12\blobapp-token\obj\Release\net8.0\blobapp-token.csproj.CoreCompileInputs.cache
+C:\tmp12\blobapp-token\obj\Release\net8.0\blobapp-token.dll
+C:\tmp12\blobapp-token\obj\Release\net8.0\refint\blobapp-token.dll
+C:\tmp12\blobapp-token\obj\Release\net8.0\blobapp-token.pdb
+C:\tmp12\blobapp-token\obj\Release\net8.0\blobapp-token.genruntimeconfig.cache
+C:\tmp12\blobapp-token\obj\Release\net8.0\ref\blobapp-token.dll
